@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 HolikStudios.com - Dorothy Simons. All rights reserved.
+# Course material: "AI-augmented music creation"
+# https://all4music.taplic.com/tutorials/ai/
+# Personal / educational use only - no commercial or competing use.
+# Contact: dorothy@holikstudios.com  |  See LICENSE.md
 """Modern Arp 08 - przejscia sus w obrebie jednego akordu.
 
 Kazdy akord trwa 4 takty:

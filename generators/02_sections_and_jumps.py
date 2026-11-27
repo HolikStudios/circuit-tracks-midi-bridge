@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 HolikStudios.com - Dorothy Simons. All rights reserved.
+# Course material: "AI-augmented music creation"
+# https://all4music.taplic.com/tutorials/ai/
+# Personal / educational use only - no commercial or competing use.
+# Contact: dorothy@holikstudios.com  |  See LICENSE.md
 """Modern Full 01 - caly utwor, transpozycja klucza, arp przeliczony.
 
 Progresja wyjsciowa: Am - F - C - G. Transpozycja: +2 poltony -> Bm - G - D - A.

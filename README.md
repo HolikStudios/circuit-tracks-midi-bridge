@@ -83,6 +83,18 @@ patches/                   patch dumps captured from the hardware (.syx as hex)
 
 ## License
 
-Course material, shared for study. Patch dumps are user content captured from the
-hardware; song files are original compositions. No third-party musical material
-is included.
+**Copyright (c) 2026 HolikStudios.com - Dorothy Simons. All rights reserved.**
+Contact: **dorothy@holikstudios.com**
+
+Free for personal, educational and non-commercial use. Commercial use and use in
+a competing product or service require written permission. Full terms:
+[LICENSE.md](LICENSE.md).
+
+Course material for the series *AI-augmented music creation*:
+<https://all4music.taplic.com/tutorials/ai/> — the article is the worked example
+of how this code is used.
+
+No third-party musical compositions are included. Song files in `songs/` are
+original works; patch dumps in `patches/` were captured from the author's own
+hardware. Novation and Circuit Tracks are trademarks of Focusrite Audio
+Engineering Ltd.; this project is not affiliated with or endorsed by them.
