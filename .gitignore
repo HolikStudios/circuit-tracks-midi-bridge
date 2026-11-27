@@ -1,0 +1,5 @@
+songs/*.json
+!songs/ct-magic-arp-v1.2.json
+!songs/ct-magic-arp-1.json
+__pycache__/
+*.pyc
